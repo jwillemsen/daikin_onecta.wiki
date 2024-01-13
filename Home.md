@@ -31,3 +31,21 @@ action:
       entity_id: water_heater.altherma
 mode: single
 ```
+
+## Change operation mode of the water heater
+
+Possible operating modes are:
+```
+  - off
+  - heat_pump
+  - performance
+```
+
+You can change to heat_pump like so:
+```
+- service: water_heater.set_operation_mode
+    data:
+      operation_mode: heat_pump
+    target:
+      entity_id: water_heater.altherma
+```
