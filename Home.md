@@ -4,7 +4,7 @@ Welcome to the daikin_residential_altherma wiki!
 
 ## Lower tank setpoint when it is hot outside to prevent heating with the BUH
 
-At the moment the outside temperature as measured by the external unit is >= 25C the hot water tank can be heated up to 43C without usage of the backup heater which costs is not as efficient. As workaround this automation lowers the tank target temperature to 33C. You will need another automation to put the target tank temperature back to your normal setpoint at another time.
+At the moment the outside temperature as measured by the external Altherma unit is >= 25C the hot water tank can be heated up to 43C without usage of the backup heater which costs is not as efficient. As workaround this automation lowers the tank target temperature to 33C. You will need another automation to put the target tank temperature back to your normal setpoint at another time.
 
 ```
 alias: LowerTankTemperature
