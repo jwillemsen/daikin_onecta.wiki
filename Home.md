@@ -1,4 +1,4 @@
-Welcome to the daikin_residential_altherma wiki!
+Welcome to the daikin onecta wiki!
 
 # Example automations
 
